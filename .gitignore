@@ -1,0 +1,20 @@
+# Ignorar carpetas de compilación de PyInstaller
+build/
+dist/
+*.spec
+
+# Ignorar carpetas virtuales y caché de Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Ignorar archivos locales del proyecto y binarios pesados
+downloads/
+bin/ffmpeg/
+bin/ffmpeg.zip
+
+# Ignorar otras carpetas temporales
+.DS_Store
+.vscode/
